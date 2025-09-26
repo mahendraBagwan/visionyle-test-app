@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "mahi ji ji",
+      "email": "mahendra@gmail.com",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "mahendra",
+      "email": "mahendra@.com",
+      "role": "admin"
+    },
+    {
+      "id": "3",
+      "username": "mahendra2",
+      "email": "mahendra2@.com",
+      "role": "admin"
+    }
+  ]
+}
